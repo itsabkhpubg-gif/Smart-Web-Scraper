@@ -100,8 +100,10 @@ Activate it on Windows PowerShell:
 
 ### 4. Install Dependencies
 
+Install all required Python packages using:
+
 ```bash
-pip install requests beautifulsoup4 pandas openpyxl
+pip install -r requirements.txt
 ```
 
 ### 5. Run the Application
@@ -110,7 +112,7 @@ pip install requests beautifulsoup4 pandas openpyxl
 py main.py
 ```
 
-The application will automatically execute the scraping, cleaning, validation, and export processes.
+The application automatically scrapes, cleans, validates, and exports the collected data into CSV and Excel formats.
 
 ## Project Execution Results
 
